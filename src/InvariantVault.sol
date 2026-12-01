@@ -26,7 +26,7 @@ contract InvariantVault {
         totalShares -= amount;
         totalAssets -= amount;
 
-        (bool sent, ) = payable(msg.sender).call{value: amount}("");
+        (bool sent,) = payable(msg.sender).call{value: amount}("");
         if (!sent) revert TransferFailed();
     }
 }
