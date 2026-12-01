@@ -2,7 +2,6 @@
 pragma solidity 0.8.24;
 
 import {Test} from "forge-std/Test.sol";
-import {StdInvariant} from "forge-std/StdInvariant.sol";
 import {InvariantVault} from "../src/InvariantVault.sol";
 
 contract VaultHandler is Test {
@@ -28,7 +27,7 @@ contract VaultHandler is Test {
     }
 }
 
-contract InvariantVaultTest is Test, StdInvariant {
+contract InvariantVaultTest is Test {
     InvariantVault private vault;
     VaultHandler private handler;
 
